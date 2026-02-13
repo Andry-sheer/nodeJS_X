@@ -1,16 +1,13 @@
 
-nav.navbar.navbar-expand-lg.bg-body-tertiary
+nav.navbar.navbar-expand-lg.bg-dark
   .container-fluid
-    a.navbar-brand(href='/') Navbar
+    a(style="width:50px; height:50px").navbar-brand.text-primary(href='/')
+      img(src='https://www.svgrepo.com/show/355140/node.svg').w-100.h-100.object-fit-contain
     button.navbar-toggler(type='button' data-bs-toggle='collapse' data-bs-target='#navbarNav' aria-controls='navbarNav' aria-expanded='false' aria-label='Toggle navigation')
       span.navbar-toggler-icon
     #navbarNav.collapse.navbar-collapse
       ul.navbar-nav
+        li.nav-item.text-primary
+          a.nav-link.active.text-primary(aria-current='page' href='/') Home
         li.nav-item
-          a.nav-link.active(aria-current='page' href='/') Home
-        li.nav-item
-          a.nav-link(href='#') Features
-        li.nav-item
-          a.nav-link(href='#') Pricing
-        li.nav-item
-          a.nav-link.disabled(aria-disabled='true') Disabled
+          a.nav-link.text-primary(href='/') Back to list
