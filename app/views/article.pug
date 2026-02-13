@@ -29,4 +29,12 @@ block content
         else
             .col-12
                 p No comments yet.
-        
+    if article
+        button#btnOpenModal.btn.btn-primary.col-12.my-4(
+            type="button"
+            data-bs-toggle="modal"
+            data-bs-target="#modal"
+            ) Add comment
+
+    else
+        button#btnOpenModal.d-none

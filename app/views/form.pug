@@ -1,0 +1,12 @@
+if article 
+  form(action=`/articles/${article._id}/comments` method='POST')
+    .form-group.mb-4
+      label(for='username') username
+      input#username.form-control(name='username' type='text' placeholder='Enter username')
+    .form-group.mb-4
+      label(for='comment') comment
+      input#comment.form-control(name='comment' type='text' placeholder='Enter comment')
+    button#btnSubmit.btn.btn-primary.col-12(type='submit') Submit
+
+else
+  h2 No Data
